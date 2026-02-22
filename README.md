@@ -96,7 +96,7 @@ O arquivo `kustomization.yaml` referencia todos os manifests.
 
 No ArgoCD UI:
 
-* Repository URL: [https://github.com/SEU-USUARIO/argocd-real-app-lab](https://github.com/SEU-USUARIO/argocd-real-app-lab)
+* Repository URL: [https://github.com/SEU-USUARIO/argocd-app-lab](https://github.com/SEU-USUARIO/argocd-app-lab)
 * Path: base
 * Cluster: [https://kubernetes.default.svc](https://kubernetes.default.svc)
 * Namespace: vote-app
@@ -278,5 +278,3 @@ Possíveis evoluções do laboratório:
 ---
 
 Este laboratório valida o funcionamento completo de GitOps com ArgoCD em ambiente local usando Minikube.
-
-```
